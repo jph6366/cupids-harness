@@ -276,6 +276,7 @@ The sixth property is:
 ## Resources
 
 - [Towards Long-Horizon Agents: A Survey](https://openreview.net/pdf?id=HyhfhlbWGh)
+- [Agent harness for large language model agents: A survey](https://www.preprints.org/manuscript/202604.0428?utm_source=blog&utm_medium=externo&utm_campaign=blog&utm_term=link-2&utm_content=harness-em-ia)
 - https://www.anthropic.com/research/building-effective-agents
 - https://github.com/RyanAlberts/best-of-Agent-Harnesses
 - https://github.com/wannabeyourfriend/awesome-harness-evolution
